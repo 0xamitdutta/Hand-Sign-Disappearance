@@ -2,6 +2,8 @@
 
 A Python virtual camera script for video calls (Google Meet, Zoom, etc.) that detects a two-handed "clone seal" gesture via MediaPipe Hands and triggers an Itachi-style crow genjutsu exit, leaving an empty room on your camera feed.
 
+![Clone Seal Hand Sign](assets/clone_seal.jpg)
+
 ## How It Works
 
 1. Captures your webcam feed (`1920x1080`) and streams it to a virtual camera via `pyvirtualcam`.

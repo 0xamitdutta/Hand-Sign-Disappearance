@@ -1,4 +1,4 @@
-# Itachi Clone Exit (Virtual Camera)
+# Hand Sign Disappearance
 
 A Python virtual camera script for video calls (Google Meet, Zoom, etc.) that detects a two-handed "clone seal" gesture via MediaPipe Hands and triggers an Itachi-style crow genjutsu exit, leaving an empty room on your camera feed.
 
